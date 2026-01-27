@@ -1,4 +1,4 @@
-name: "STAGING ENV: Snowflake Terraform Database Workflow"
+name: "STAGING ENV: Snowflake  Terraform Database Workflow"
 
 on: 
   push:
