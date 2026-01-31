@@ -9,6 +9,8 @@ resource "snowflake_account_role" "dev_role" {
 module "database" {
   source = "../../"
 
+  snowflake_private_key = var.snowflake_private_key
+
   context_templates = var.context_templates
 
   name                        = "example_db"
