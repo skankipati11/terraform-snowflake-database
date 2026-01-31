@@ -72,6 +72,8 @@ module "database" {
 module "project_database" {
   source = "../../"
 
+  snowflake_private_key = var.snowflake_private_key
+
   context_templates = var.context_templates
 
   name = "analytics"
